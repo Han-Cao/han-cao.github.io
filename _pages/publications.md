@@ -10,7 +10,7 @@ author_profile: true
 
 ## 2026
 
-- **Cao, H.**, Fu, Y., Zhou, X., Duan, Y., Ip, F. C. F., Chen, Y., Hu, S., Liu, S.C., Kwok, T. C. Y., Mok, K. Y., Cheung, T. H., Hardy, J., Fu, A. K., & Ip, N. Y. (2026). Genome-wide analysis of common structural variants in Alzheimer’s disease identifies a risk-associated regulatory CCG repeat in FAM193B. *Nature Neuroscience*. [![repo-badge][github]](https://github.com/Han-Cao/AD_Structural_Variation) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14851280.svg)](https://doi.org/10.5281/zenodo.14851280)
+- **Cao, H.**, Fu, Y., Zhou, X., Duan, Y., Ip, F. C. F., Chen, Y., Hu, S., Liu, S.C., Kwok, T. C. Y., Mok, K. Y., Cheung, T. H., Hardy, J., Fu, A. K., & Ip, N. Y. (2026). Genome-wide analysis of common structural variants in Alzheimer’s disease identifies a risk-associated regulatory CCG repeat in FAM193B. *Nature Neuroscience*. [![repo-badge][github]](https://github.com/Han-Cao/AD_Structural_Variation) [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.14851280-blue)](https://doi.org/10.5281/zenodo.14851280)
 
 
 - Thomassen, J. Q., Leonard, H., Ulms, B., Grenier-Boley, B., Heikkinen, S., Garcia-González, P., Castillo-Morales, A., Kikuchi, M., Gim, J., **Cao, H.**, Küçükali, F., Amin, N., Yoon, D., de Rojas, I., Alvarez Jerez, P., Alvarez, V., Arosio, B., Bellenguez, C., Bergh, S., … Frikke-Schmidt, R. (2026). APOE-stratified genome-wide association analyses provide insights into the genetic etiology of Alzheimers’s disease. *Nature Genetics*.
