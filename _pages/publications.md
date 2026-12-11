@@ -10,7 +10,9 @@ author_profile: true
 
 ## 2026
 
-- **Cao, H.**, Fu, Y., Zhou, X., Duan, Y., Ip, F. C. F., Chen, Y., Hu, S., Liu, S.C., Kwok, T. C. Y., Mok, K. Y., Cheung, T. H., Hardy, J., Fu, A. K., & Ip, N. Y. (2026). Genome-wide analysis of common structural variants in Alzheimer’s disease identifies a risk-associated regulatory CCG repeat in FAM193B. *Nature Neuroscience*.
+- **Cao, H.**, Fu, Y., Zhou, X., Duan, Y., Ip, F. C. F., Chen, Y., Hu, S., Liu, S.C., Kwok, T. C. Y., Mok, K. Y., Cheung, T. H., Hardy, J., Fu, A. K., & Ip, N. Y. (2026). Genome-wide analysis of common structural variants in Alzheimer’s disease identifies a risk-associated regulatory CCG repeat in FAM193B. *Nature Neuroscience*. [![repo-badge][github]](https://github.com/Han-Cao/AD_Structural_Variation) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14851280.svg)](https://doi.org/10.5281/zenodo.14851280)
+
+
 - Thomassen, J. Q., Leonard, H., Ulms, B., Grenier-Boley, B., Heikkinen, S., Garcia-González, P., Castillo-Morales, A., Kikuchi, M., Gim, J., **Cao, H.**, Küçükali, F., Amin, N., Yoon, D., de Rojas, I., Alvarez Jerez, P., Alvarez, V., Arosio, B., Bellenguez, C., Bergh, S., … Frikke-Schmidt, R. (2026). APOE-stratified genome-wide association analyses provide insights into the genetic etiology of Alzheimers’s disease. *Nature Genetics*.
 - Wong, H. Y., Jin, C., Yuen, S. L., Yang, X., Gill, S. S., Xu, J., Lai, K. P. E., Fu, W.-Y., Gao, W., Wang, X., Wang, J., **Cao, H.**, Lv, G., Mok, K. Y., Tian, R., Fu, A. K. Y., Chen, H., & Ip, N. Y. (2026). DeepPlaque: A scalable multimodal platform for Aβ pathology and cell analysis in Alzheimer’s disease. *EMBO Molecular Medicine*.
 - **Cao, H.**, Zheng, Z., Zhou, X., Kikuchi, M., Wong, H. Y., Cheng, E. Y. L., Wong, B. W. Y., Lo, R. M. N., Shoai, M., Chong, J. R., Chan, A. L. T., Chen, C., Lam, L. C. W., Mok, V. C. T., Kwok, T. C. Y., Initiative, J. A. D. N., Initiative, A. D. N., Chen, Y., Ip, F. C. F., … Ip, N. Y. (2026). Ethnic-specific effects of the LILRB2–LILRB5 locus and newly identified risk loci for Alzheimer’s disease in the East Asian population. *Alzheimer’s & Dementia*.
@@ -37,3 +39,6 @@ author_profile: true
 
 ## 2020
 - Lau, S. F., **Cao, H.**, Fu, A. K., & Ip, N. Y. (2020). Single-nucleus transcriptome analysis reveals dysregulation of angiogenic endothelial cells and neuroprotective glia in Alzheimer’s disease. *Proceedings of the National Academy of Sciences of the United States of America*.
+
+
+[github]: https://img.shields.io/badge/github-repo-blue?logo=github
